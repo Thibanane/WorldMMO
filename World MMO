@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mon Site Roblox</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f8ff;
+            padding: 50px;
+        }
+        h1 {
+            color: #3333cc;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bienvenue sur mon site Roblox</h1>
+    <p>Clique sur le bouton pour jouer à mon jeu !</p>
+    <button id="playButton">Jouer au jeu</button>
+
+    <script>
+        document.getElementById("playButton").onclick = function() {
+            window.location.href = "https://www.roblox.com/games/ID_DE_TON_JEU";
+        }
+    </script>
+</body>
+</html>
